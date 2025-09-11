@@ -224,6 +224,10 @@ class Spawner(LoggingConfigurable):
     def last_activity(self):
         return self.orm_spawner.last_activity
 
+    @property
+    def scheduler_options(self):
+        return self.orm_spawner.scheduler_options
+
     # Spawner.server is a wrapper of the ORM orm_spawner.server
     # make sure it's always in sync with the underlying state
     # this is harder to do with traitlets,

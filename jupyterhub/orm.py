@@ -416,6 +416,7 @@ class Spawner(Base):
     started = Column(DateTime)
     last_activity = Column(DateTime, nullable=True)
     user_options = Column(JSONDict)
+    scheduler_options = Column(JSONDict)
 
     # added in 2.0
     oauth_client_id = Column(

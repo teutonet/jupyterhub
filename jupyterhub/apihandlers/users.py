@@ -1036,6 +1036,15 @@ class ActivityAPIHandler(APIHandler):
                         isoformat(last_activity),
                         isoformat(user.last_activity),
                     )
+        scheduler_options = body.get("scheduler_options")
+
+        if scheduler_options:
+            self.log.debug(
+                "Scheduler Options on user %s: %s",
+                user.name,
+                scheduler_options
+            )
+            spawner.scheduler_options = scheduler_options
 
         self.db.commit()
 

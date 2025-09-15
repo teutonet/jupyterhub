@@ -199,6 +199,7 @@ class APIHandler(BaseHandler):
             'pending': pending,
             'ready': ready,
             'stopped': stopped,
+            'scheduler_options': spawner.scheduler_options,
             'url': url_path_join(user.url, url_escape_path(spawner.name), '/'),
             'user_options': spawner.user_options,
             'progress_url': user.progress_url(spawner.name),

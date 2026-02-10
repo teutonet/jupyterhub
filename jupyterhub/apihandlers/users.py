@@ -1038,7 +1038,7 @@ class ActivityAPIHandler(APIHandler):
                     )
         scheduler_options = body.get("scheduler_options")
 
-        if scheduler_options:
+        if scheduler_options is not None:
             self.log.debug(
                 "Scheduler Options on user %s: %s",
                 user.name,
